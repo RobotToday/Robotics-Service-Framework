@@ -1,0 +1,50 @@
+# RSF White Paper v1.0
+
+The RSF White Paper v1.0 introduces the Robotics Service Framework as a capability framework and certification system for industrial robot service professionals.
+
+The initial public web release covers **Part I: Chapter 1 + Chapter 2 + Appendices A-D**. Later chapters will be released progressively through the public roadmap and future RFC process.
+
+## Purpose
+
+The white paper defines the service-capability layer that sits above formal compliance baselines and below market service operations. It addresses practical questions that are not fully answered by existing robot safety or quality standards:
+
+- Who is qualified to service robots?
+- How should service competence be assessed?
+- How should robot service quality be promised, measured, and improved?
+- How can service procedures work across different robot platforms?
+- How should remote service, service data, and AI/ML system service be handled?
+
+## Chapter Release Status
+
+| Status | Chapter | Purpose |
+| --- | --- | --- |
+| Released | Chapter 1 · RSF Framework — General Overview | Defines the five capability-layer needs, RSF's three-layer relationship with existing standards, and the scope and usage of the framework. |
+| Released | Chapter 2 · Six Capability Domains — Overview and Relationship Map | Introduces the six capability domains, domain relationships, service scenario mapping, and certification growth pathway. |
+| Released | Appendix A · Standards-to-Six Capability Domains Mapping Matrix | Maps referenced standards and operational references to RSF's six capability domains. |
+| Released | Appendix B · Automotive 4S System — Adoption Logic and Transformation Boundaries | Explains which 4S service-system ideas can inform RSF and where robotics service needs a different model. |
+| Released | Appendix C · RSF Innovation Contribution and Competitive Positioning | Summarizes RSF's proposed contribution and its relationship to existing service, standards, and certification references. |
+| Released | Appendix D · Glossary of Terms | Defines key RSF terms used across the initial public release. |
+| Upcoming | Chapter 3 · Domain 1 · Service Lifecycle Management | Will begin the domain-by-domain release sequence with lifecycle service operations. |
+| Upcoming | Chapter 4 · Domain 2 · Fault Diagnosis & Technical Support | Will cover stratified diagnostics, tool capability, root-cause analysis, and technical-support procedures. |
+| Upcoming | Chapter 5 · Domain 3 · Remote Service & Digital Operations | Will cover remote diagnostics, monitoring, digital operations, OTA workflow, and service-data handling. |
+| Upcoming | Chapter 6 · Domain 4 · SLA Design & Service Commitment | Will cover robotics service commitments, response metrics, availability, escalation, and performance review. |
+| Upcoming | Chapter 7 · Domain 5 · Cross-Platform Service Procedures | Will cover unified service procedures across industrial arms, cobots, AMRs, humanoid robots, and mixed fleets. |
+| Upcoming | Chapter 8 · Domain 6 · AI/ML System Service Methods | Will cover AI-layer service methods, model performance, update and rollback workflows, and AI service governance. |
+| Upcoming | Chapter 9 · RSF Certification System | Will cover certification principles, four-tier framework, validity, CPD, governance, and market development path. |
+
+## Downloads
+
+- [English PDF](assets/pdf/RSF_Whitepaper_v1_0_EN.pdf)
+- Latest web release and downloads: `https://rsf.robottoday.com/white-paper.html`
+
+## Citation
+
+`RSF Robotics Service Framework v1.0, RobotToday.com`
+
+## Boundary
+
+RSF references ISO, IEC, ANSI/RIA, and related standards for descriptive purposes only. The official standards texts remain authoritative. RSF does not replace safety standards, legal requirements, product certification, manufacturer instructions, or professional engineering judgment.
+
+## License and Use
+
+Short public summaries, contribution materials, RFC drafts, and repository documentation are licensed under CC BY-NC 4.0 unless otherwise noted. Complete white paper files, full-document reproduction, translation, commercial use, training use, certification, and service-provider authorization require separate written permission.

@@ -1,0 +1,40 @@
+# RSF Overview
+
+The Robotics Service Framework (RSF) is a framework initiative for defining robot service capability across the post-delivery lifecycle.
+
+RSF focuses on the service questions that determine whether robot products can be deployed, maintained, repaired, remotely supported, and trusted by customers after purchase.
+
+The initial public web release covers Chapter 1, Chapter 2, and Appendices A-D of the RSF White Paper v1.0.
+
+## Core Positioning
+
+RSF is not a replacement for existing safety or compliance standards. It is a service-capability framework that helps define:
+
+- Service roles and competence.
+- Lifecycle service procedures.
+- Service quality and SLA language.
+- Remote service and service-data governance.
+- Cross-platform service methods.
+- AI/ML service considerations.
+- Certification and training pathways.
+
+## Current Public Release
+
+- Chapter 1 · RSF Framework — General Overview
+- Chapter 2 · Six Capability Domains — Overview and Relationship Map
+- Appendix A · Standards-to-Six Capability Domains Mapping Matrix
+- Appendix B · Automotive 4S System — Adoption Logic and Transformation Boundaries
+- Appendix C · RSF Innovation Contribution and Competitive Positioning
+- Appendix D · Glossary of Terms
+
+Later domain chapters, certification/ATC details, service templates, and RFCs will be released progressively through the public roadmap.
+
+## Primary Audiences
+
+- Robot manufacturers
+- Service providers
+- System integrators
+- Training organizations
+- Service engineers and service managers
+- Procurement and customer operations teams
+- Researchers, analysts, and standards observers

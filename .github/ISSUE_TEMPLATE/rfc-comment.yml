@@ -1,0 +1,79 @@
+name: RFC comment
+description: Comment on a current or planned RSF Request for Comments topic.
+title: "[RFC Comment]: "
+labels:
+  - rfc
+  - feedback
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for comments on RSF RFC topics such as lifecycle service, capability domains, certification levels, or service-provider networks.
+
+        Please do not submit confidential product data, customer data, proprietary service records, copied standards text, or private personal information.
+  - type: dropdown
+    id: rfc_topic
+    attributes:
+      label: RFC topic
+      description: Select the RFC topic closest to your comment.
+      options:
+        - RFC 0001 - Service lifecycle model
+        - RFC 0002 - Six capability domains
+        - RFC 0003 - Certification levels
+        - RFC 0004 - Service provider network
+        - Future RFC topic
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: comment_type
+    attributes:
+      label: Comment type
+      options:
+        - Support / agreement
+        - Concern / risk
+        - Gap or missing scenario
+        - Terminology clarification
+        - Implementation feasibility
+        - Suggested wording
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: reviewer_role
+    attributes:
+      label: Reviewer role
+      options:
+        - Manufacturer reviewer
+        - Service provider
+        - Expert reviewer
+        - Training partner
+        - Researcher / analyst
+        - Customer / procurement
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: comment
+    attributes:
+      label: RFC comment
+      description: Provide your comment, concern, or suggestion.
+      placeholder: "Explain the point you want the RSF team to review."
+    validations:
+      required: true
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Rationale or evidence
+      description: Optional non-confidential rationale, service scenario, or operational consideration.
+      placeholder: "Why does this matter? What scenario should the RFC account for?"
+    validations:
+      required: false
+  - type: textarea
+    id: proposed_resolution
+    attributes:
+      label: Proposed resolution
+      description: Optional wording, model change, or decision proposal.
+      placeholder: "Suggested resolution or text change."
+    validations:
+      required: false

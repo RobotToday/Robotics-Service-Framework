@@ -1,0 +1,58 @@
+name: Typo or correction
+description: Report a typo, broken link, formatting issue, or minor correction in RSF materials.
+title: "[Correction]: "
+labels:
+  - correction
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for small corrections such as typos, broken links, unclear wording, formatting issues, or outdated references.
+
+        Please do not paste large excerpts from standards documents or third-party copyrighted materials.
+  - type: dropdown
+    id: correction_type
+    attributes:
+      label: Correction type
+      options:
+        - Typo
+        - Broken link
+        - Formatting issue
+        - Unclear wording
+        - Outdated reference
+        - Terminology inconsistency
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Location
+      description: Identify the file, page, chapter, section, or URL.
+      placeholder: "Example: WHITEPAPER.md, Resources page, White Paper Appendix D"
+    validations:
+      required: true
+  - type: textarea
+    id: current_text
+    attributes:
+      label: Current text or issue
+      description: Paste the short phrase, link, or description of the issue.
+      placeholder: "Current wording or broken link."
+    validations:
+      required: true
+  - type: textarea
+    id: suggested_correction
+    attributes:
+      label: Suggested correction
+      description: Provide the corrected wording or target link if known.
+      placeholder: "Suggested replacement."
+    validations:
+      required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Optional context that helps verify the correction.
+      placeholder: "Any extra context."
+    validations:
+      required: false

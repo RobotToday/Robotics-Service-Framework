@@ -1,0 +1,76 @@
+name: General feedback
+description: Share structured feedback on RSF concepts, terminology, release materials, or participation pathways.
+title: "[Feedback]: "
+labels:
+  - feedback
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reviewing the Robotics Service Framework (RSF).
+
+        Please do not submit confidential product data, customer data, proprietary service records, copied standards text, or private personal information.
+  - type: dropdown
+    id: reviewer_role
+    attributes:
+      label: Reviewer role
+      description: Choose the perspective closest to your feedback.
+      options:
+        - Manufacturer reviewer
+        - Service provider
+        - Expert reviewer
+        - Training partner
+        - Researcher / analyst
+        - Customer / procurement
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: feedback_area
+    attributes:
+      label: Feedback area
+      description: Which RSF area does this feedback mainly concern?
+      options:
+        - Framework positioning
+        - Six capability domains
+        - Lifecycle service model
+        - Certification pathway
+        - Standards relationship
+        - Participation model
+        - Glossary / terminology
+        - Website or repository documentation
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: document_section
+    attributes:
+      label: Related document or section
+      description: "Example: White Paper Chapter 2, Appendix D, Resources page, README."
+      placeholder: "White Paper Chapter 2"
+    validations:
+      required: false
+  - type: textarea
+    id: feedback_summary
+    attributes:
+      label: Feedback summary
+      description: Briefly describe the issue, gap, or suggestion.
+      placeholder: "Describe what should be clarified, improved, added, or reconsidered."
+    validations:
+      required: true
+  - type: textarea
+    id: suggested_change
+    attributes:
+      label: Suggested change
+      description: If you have proposed wording or a concrete improvement, add it here.
+      placeholder: "Suggested wording, structure, or next step."
+    validations:
+      required: false
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Optional context such as market, robot category, service scenario, or use case. Keep it non-confidential.
+      placeholder: "Example: overseas field-service setup for AMRs, training pathway for service engineers, mixed-fleet maintenance..."
+    validations:
+      required: false

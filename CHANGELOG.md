@@ -2,6 +2,13 @@
 
 All notable public changes to the Robotics Service Framework repository should be recorded here.
 
+## 2026-07-13 - White Paper v1.1 and Chapter 3 Release
+
+- Updated public-facing repository documentation to reference RSF White Paper v1.1.
+- Updated the current release scope to Part I: Chapter 1 + Chapter 2 + Chapter 3 + Appendices A-D.
+- Marked Chapter 3 · Domain 1 · Service Lifecycle Management as released, with lifecycle model, incident-response improvement loop, documentation/configuration baselines, and KPI framework coverage.
+- Updated PDF links to the v1.1 English white paper file.
+
 ## v1.0 - Initial Public Repository Draft
 
 - Added repository overview and public project structure.

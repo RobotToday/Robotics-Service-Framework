@@ -4,7 +4,7 @@ The Robotics Service Framework (RSF) is a framework initiative for defining robo
 
 RSF focuses on the service questions that determine whether robot products can be deployed, maintained, repaired, remotely supported, and trusted by customers after purchase.
 
-The initial public web release covers Chapter 1, Chapter 2, and Appendices A-D of the RSF White Paper v1.0.
+The current public web release covers Chapter 1, Chapter 2, Chapter 3, and Appendices A-D of the RSF White Paper v1.1.
 
 ## Core Positioning
 
@@ -22,6 +22,7 @@ RSF is not a replacement for existing safety or compliance standards. It is a se
 
 - Chapter 1 · RSF Framework — General Overview
 - Chapter 2 · Six Capability Domains — Overview and Relationship Map
+- Chapter 3 · Domain 1 · Service Lifecycle Management: five-phase lifecycle model, incident-response improvement loop, service documentation, configuration baselines, and KPI framework.
 - Appendix A · Standards-to-Six Capability Domains Mapping Matrix
 - Appendix B · Automotive 4S System — Adoption Logic and Transformation Boundaries
 - Appendix C · RSF Innovation Contribution and Competitive Positioning

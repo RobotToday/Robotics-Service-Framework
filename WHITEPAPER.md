@@ -1,8 +1,8 @@
-# RSF White Paper v1.0
+# RSF White Paper v1.1
 
-The RSF White Paper v1.0 introduces the Robotics Service Framework as a capability framework and certification system for industrial robot service professionals.
+The RSF White Paper v1.1 introduces the Robotics Service Framework as a capability framework and certification system for industrial robot service professionals.
 
-The initial public web release covers **Part I: Chapter 1 + Chapter 2 + Appendices A-D**. Later chapters will be released progressively through the public roadmap and future RFC process.
+The current public web release covers **Part I: Chapter 1 + Chapter 2 + Chapter 3 + Appendices A-D**. Later chapters will be released progressively through the public roadmap and future RFC process.
 
 ## Purpose
 
@@ -20,11 +20,11 @@ The white paper defines the service-capability layer that sits above formal comp
 | --- | --- | --- |
 | Released | Chapter 1 · RSF Framework — General Overview | Defines the five capability-layer needs, RSF's three-layer relationship with existing standards, and the scope and usage of the framework. |
 | Released | Chapter 2 · Six Capability Domains — Overview and Relationship Map | Introduces the six capability domains, domain relationships, service scenario mapping, and certification growth pathway. |
+| Released | Chapter 3 · Domain 1 · Service Lifecycle Management | Introduces the five-phase service lifecycle model, phase-specific service actions, incident-response improvement loop, documentation baselines, and the Domain 1 KPI framework. |
 | Released | Appendix A · Standards-to-Six Capability Domains Mapping Matrix | Maps referenced standards and operational references to RSF's six capability domains. |
 | Released | Appendix B · Automotive 4S System — Adoption Logic and Transformation Boundaries | Explains which 4S service-system ideas can inform RSF and where robotics service needs a different model. |
 | Released | Appendix C · RSF Innovation Contribution and Competitive Positioning | Summarizes RSF's proposed contribution and its relationship to existing service, standards, and certification references. |
-| Released | Appendix D · Glossary of Terms | Defines key RSF terms used across the initial public release. |
-| Upcoming | Chapter 3 · Domain 1 · Service Lifecycle Management | Will begin the domain-by-domain release sequence with lifecycle service operations. |
+| Released | Appendix D · Glossary of Terms | Defines key RSF terms used across the current public release. |
 | Upcoming | Chapter 4 · Domain 2 · Fault Diagnosis & Technical Support | Will cover stratified diagnostics, tool capability, root-cause analysis, and technical-support procedures. |
 | Upcoming | Chapter 5 · Domain 3 · Remote Service & Digital Operations | Will cover remote diagnostics, monitoring, digital operations, OTA workflow, and service-data handling. |
 | Upcoming | Chapter 6 · Domain 4 · SLA Design & Service Commitment | Will cover robotics service commitments, response metrics, availability, escalation, and performance review. |
@@ -34,12 +34,12 @@ The white paper defines the service-capability layer that sits above formal comp
 
 ## Downloads
 
-- [English PDF](assets/pdf/RSF_Whitepaper_v1_0_EN.pdf)
+- [English PDF](assets/pdf/RSF_Whitepaper_v1_1_EN.pdf)
 - Latest web release and downloads: `https://rsf.robottoday.com/white-paper.html`
 
 ## Citation
 
-`RSF Robotics Service Framework v1.0, RobotToday.com`
+`RSF Robotics Service Framework v1.1, RobotToday.com`
 
 ## Boundary
 

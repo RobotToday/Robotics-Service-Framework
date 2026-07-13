@@ -4,7 +4,7 @@ RSF uses six capability domains as the backbone of the framework.
 
 ## Domain 1 · Service Lifecycle Management
 
-Planning, executing, recording, and improving service activities from delivery to retirement.
+Planning, executing, recording, and improving service activities across delivery and installation, run-in and commissioning, preventive maintenance, corrective maintenance and overhaul, and decommissioning.
 
 ## Domain 2 · Fault Diagnosis & Technical Support
 

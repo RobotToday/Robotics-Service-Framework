@@ -1,6 +1,6 @@
 # Lifecycle Service Model
 
-RSF defines robot service as a lifecycle activity rather than a single repair event.
+RSF defines robot service as a lifecycle activity rather than a single repair event. Chapter 3 of the RSF White Paper v1.1 expands this into Domain 1, Service Lifecycle Management.
 
 ## Five-Phase Model
 
@@ -12,7 +12,7 @@ RSF defines robot service as a lifecycle activity rather than a single repair ev
 
 ## Why It Matters
 
-Robot service capability must be visible before purchase and traceable after delivery. Lifecycle service records help manufacturers, service providers, and customers understand responsibility, condition, configuration, maintenance history, and future service needs.
+Robot service capability must be visible before purchase and traceable after delivery. Lifecycle service records help manufacturers, service providers, and customers understand responsibility, condition, configuration, maintenance history, incident closure, performance indicators, and future service needs.
 
 ## Related Topics
 
@@ -22,3 +22,4 @@ Robot service capability must be visible before purchase and traceable after del
 - Preventive maintenance strategy
 - Incident response and root-cause closure
 - Retirement and asset-disposal records
+- Domain 1 KPI tracking

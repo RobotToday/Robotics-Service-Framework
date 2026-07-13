@@ -6,7 +6,7 @@ The complete RSF White Paper PDF/DOCX and any marked full-version documents are 
 
 Required citation format:
 
-**RSF Robotics Service Framework v1.0, RobotToday.com**
+**RSF Robotics Service Framework v1.1, RobotToday.com**
 
 You may:
 

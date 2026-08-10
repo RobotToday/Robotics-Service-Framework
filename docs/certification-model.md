@@ -1,6 +1,6 @@
 # Certification Model
 
-The RSF White Paper v1.1 introduces a four-tier certification and capability-growth pathway.
+The RSF White Paper v1.2 introduces a four-tier certification and capability-growth pathway.
 
 ## Four Tiers
 

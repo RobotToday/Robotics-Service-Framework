@@ -6,8 +6,8 @@ RSF focuses on the service layer after delivery: installation, commissioning, pr
 
 ## Current Status
 
-- Current public document: **RSF White Paper v1.1**
-- Current web release: **Part I · Chapter 1 + Chapter 2 + Chapter 3 + Appendices A-D**
+- Current public document: **RSF White Paper v1.2**
+- Current web release: **Part I · Chapter 1 + Chapter 2 + Chapter 3 + Chapter 4 + Appendices A-D**
 - Publisher: **RSF Initiative by RobotToday.com**
 - Project status: public framework initiative and early collaboration repository
 - Website: `https://rsf.robottoday.com`
@@ -16,7 +16,7 @@ RSF focuses on the service layer after delivery: installation, commissioning, pr
 ## White Paper
 
 - [White Paper summary](WHITEPAPER.md)
-- [English PDF](assets/pdf/RSF_Whitepaper_v1_1_EN.pdf)
+- [English PDF](assets/pdf/RSF_Whitepaper_v1_2_EN.pdf)
 - Latest web release and downloads: `https://rsf.robottoday.com/white-paper.html`
 
 ## Framework Overview
@@ -46,7 +46,7 @@ The public RSF website currently uses the following main sections:
 - This repository does **not** authorize any third party to issue RSF certification, operate RSF examinations, or claim official RSF authorization.
 - References to ISO, IEC, ANSI/RIA, and related standards are descriptive only. This repository does not reproduce official standards text and does not replace formal compliance requirements.
 - Short public summaries, contribution materials, issue templates, RFC drafts, and repository documentation are published under **CC BY-NC 4.0** unless otherwise noted. Complete white paper files, full-document reproduction, translation, commercial use, training use, certification, and service-provider authorization require separate written permission. See [LICENSE](LICENSE.md) and [NOTICE](NOTICE.md).
-- Required citation format: `RSF Robotics Service Framework v1.1, RobotToday.com`
+- Required citation format: `RSF Robotics Service Framework v1.2, RobotToday.com`
 
 ## How to Participate
 

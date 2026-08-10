@@ -2,6 +2,13 @@
 
 All notable public changes to the Robotics Service Framework repository should be recorded here.
 
+## 2026-08-10 - White Paper v1.2 and Chapter 4 Release
+
+- Published the metadata-enriched English PDF for RSF White Paper v1.2.
+- Updated the public release scope to Part I: Chapter 1 + Chapter 2 + Chapter 3 + Chapter 4 + Appendices A-D.
+- Marked Chapter 4 · Domain 2 · Fault Diagnosis & Technical Support as released, covering four-layer stratified diagnosis, diagnostic-tool capability, intermittent-fault methods, root-cause closure, escalation, knowledge capture, and KPIs.
+- Added the v1.2 PDF to the repository and aligned the RSF website download and release information.
+
 ## 2026-07-13 - White Paper v1.1 and Chapter 3 Release
 
 - Updated public-facing repository documentation to reference RSF White Paper v1.1.

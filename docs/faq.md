@@ -26,7 +26,7 @@ Not automatically. Public naming or attribution requires explicit confirmation.
 
 ## What is the current public release?
 
-The current public web release covers Chapter 1, RSF Framework — General Overview, Chapter 2, Six Capability Domains — Overview and Relationship Map, Chapter 3, Domain 1 · Service Lifecycle Management, and Appendices A-D.
+The current public web release covers Chapter 1, RSF Framework — General Overview, Chapter 2, Six Capability Domains — Overview and Relationship Map, Chapter 3, Domain 1 · Service Lifecycle Management, Chapter 4, Domain 2 · Fault Diagnosis & Technical Support, and Appendices A-D.
 
 ## What does RFC mean?
 

@@ -1,8 +1,8 @@
-# RSF White Paper v1.2
+# RSF White Paper v1.3
 
-The RSF White Paper v1.2 introduces the Robotics Service Framework as a capability framework and certification system for industrial robot service professionals.
+The RSF White Paper v1.3 introduces the Robotics Service Framework as a capability framework and certification system for industrial robot service professionals.
 
-The current public web release covers **Part I: Chapter 1 + Chapter 2 + Chapter 3 + Chapter 4 + Appendices A-D**. Later chapters will be released progressively through the public roadmap and future RFC process.
+The current public web release covers **Part I: Chapter 1 + Chapter 2 + Chapter 3 + Chapter 4 + Chapter 5 + Chapter 6 + Appendices A-D**. Later chapters will be released progressively through the public roadmap and future RFC process.
 
 ## Purpose
 
@@ -26,8 +26,8 @@ The white paper defines the service-capability layer that sits above formal comp
 | Released | Appendix C · RSF Innovation Contribution and Competitive Positioning | Summarizes RSF's proposed contribution and its relationship to existing service, standards, and certification references. |
 | Released | Appendix D · Glossary of Terms | Defines key RSF terms used across the current public release. |
 | Released | Chapter 4 · Domain 2 · Fault Diagnosis & Technical Support | Introduces the four-layer stratified diagnostic framework, seven diagnostic-tool capabilities, intermittent-fault methods, fault-response and root-cause closure, escalation, knowledge capture, and Domain 2 KPIs. |
-| Upcoming | Chapter 5 · Domain 3 · Remote Service & Digital Operations | Will cover remote diagnostics, monitoring, digital operations, OTA workflow, and service-data handling. |
-| Upcoming | Chapter 6 · Domain 4 · SLA Design & Service Commitment | Will cover robotics service commitments, response metrics, availability, escalation, and performance review. |
+| Released | Chapter 5 · Domain 3 · Remote Service & Digital Operations | Introduces remote-service capability, secure remote access, robot digital twins, operations data infrastructure, predictive and prescriptive maintenance, OTA management, edge-cloud collaboration, and Domain 3 KPIs. |
+| Released | Chapter 6 · Domain 4 · SLA Design & Service Commitment | Introduces robot SLA metrics with OEE as the core indicator, four-tier SLA products, new-entrant assurance strategies, performance tracking, compensation, RaaS restructuring, joint review, and Domain 4 KPIs. |
 | Upcoming | Chapter 7 · Domain 5 · Cross-Platform Service Procedures | Will cover unified service procedures across industrial arms, cobots, AMRs, humanoid robots, and mixed fleets. |
 | Upcoming | Chapter 8 · Domain 6 · AI/ML System Service Methods | Will cover AI-layer service methods, model performance, update and rollback workflows, and AI service governance. |
 | Upcoming | Chapter 9 · RSF Certification System | Will cover certification principles, four-tier framework, validity, CPD, governance, and market development path. |
@@ -36,14 +36,20 @@ The white paper defines the service-capability layer that sits above formal comp
 
 Chapter 4, **Domain 2 · Fault Diagnosis & Technical Support**, turns robot-fault handling into a repeatable, evidence-based capability. It introduces the four-layer diagnostic architecture (mechanical body, electrical control, software middleware, and AI decision), a diagnostic funnel for initial layer localisation, seven brand-neutral tool capabilities, priority classification, intermittent-fault data collection, an eight-step response procedure, root-cause and known-fault-library practices, OEM escalation reporting, and the Domain 2 KPI framework.
 
+## Chapters 5 and 6 Summary
+
+Chapter 5, **Domain 3 · Remote Service & Digital Operations**, defines the digital operating layer for remote robot service: secure remote access, robot digital twins, operations-data infrastructure, predictive and prescriptive maintenance, OTA firmware and software management, edge-cloud collaboration, end-to-end remote delivery, and measurable KPIs.
+
+Chapter 6, **Domain 4 · SLA Design & Service Commitment**, turns service promises into measurable and reviewable commitments. It introduces an OEE-centered robot SLA metrics framework, a four-tier SLA product system, assurance strategies for new entrant robot companies, performance tracking and compensation, the RaaS model, joint review, continuous improvement, and Domain 4 KPIs.
+
 ## Downloads
 
-- [English PDF](assets/pdf/RSF_Whitepaper_v1_2_EN.pdf)
+- [English PDF](assets/pdf/RSF_Whitepaper_v1_3_EN.pdf)
 - Latest web release and downloads: `https://rsf.robottoday.com/white-paper.html`
 
 ## Citation
 
-`RSF Robotics Service Framework v1.2, RobotToday.com`
+`RSF Robotics Service Framework v1.3, RobotToday.com`
 
 ## Boundary
 

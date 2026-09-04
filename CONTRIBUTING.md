@@ -2,7 +2,7 @@
 
 Thank you for your interest in the Robotics Service Framework (RSF).
 
-This repository is intended for structured feedback on RSF concepts, terminology, public documentation, and future RFC topics. The current public web release covers Chapter 1, Chapter 2, Chapter 3, Chapter 4, and Appendices A-D of the RSF White Paper v1.2.
+This repository is intended for structured feedback on RSF concepts, terminology, public documentation, and future RFC topics. The current public web release covers Chapter 1, Chapter 2, Chapter 3, Chapter 4, Chapter 5, Chapter 6, and Appendices A-D of the RSF White Paper v1.3.
 
 ## Good Contributions
 

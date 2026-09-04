@@ -2,6 +2,14 @@
 
 All notable public changes to the Robotics Service Framework repository should be recorded here.
 
+## 2026-09-04 - White Paper v1.3 and Chapters 5-6 Release
+
+- Published the metadata-enriched English PDF for RSF White Paper v1.3.
+- Updated the public release scope to Part I: Chapter 1 + Chapter 2 + Chapter 3 + Chapter 4 + Chapter 5 + Chapter 6 + Appendices A-D.
+- Marked Chapter 5 · Domain 3 · Remote Service & Digital Operations and Chapter 6 · Domain 4 · SLA Design & Service Commitment as released.
+- Added v1.3 coverage for secure remote access, robot digital twins, predictive maintenance, OTA management, SLA metrics, four-tier SLA products, RaaS, and KPI frameworks.
+- Added the v1.3 PDF to the repository and aligned the RSF website release information.
+
 ## 2026-08-10 - White Paper v1.2 and Chapter 4 Release
 
 - Published the metadata-enriched English PDF for RSF White Paper v1.2.

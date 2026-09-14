@@ -1,6 +1,6 @@
 # Lifecycle Service Model
 
-RSF defines robot service as a lifecycle activity rather than a single repair event. Chapter 3 of the RSF White Paper v1.3 expands this into Domain 1, Service Lifecycle Management.
+RSF defines robot service as a lifecycle activity rather than a single repair event. Chapter 3 of the RSF White Paper v1.4 expands this into Domain 1, Service Lifecycle Management.
 
 ## Five-Phase Model
 

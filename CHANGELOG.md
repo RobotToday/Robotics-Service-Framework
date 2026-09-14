@@ -2,6 +2,14 @@
 
 All notable public changes to the Robotics Service Framework repository should be recorded here.
 
+## 2026-09-14 - White Paper v1.4 and Chapters 7-8 Release
+
+- Published the metadata-enriched English PDF for RSF White Paper v1.4.
+- Updated the public release scope to Part I: Chapters 1-8 + Appendices A-D.
+- Marked Chapter 7 · Domain 5 · Cross-Platform Service Procedures and Chapter 8 · Domain 6 · AI/ML System Service Methods as released.
+- Added v1.4 coverage for UCSP, platform-specific procedures, heterogeneous-fleet service management, AI dual-role service methods, model evaluation, MLOps, AI-enabled service delivery, data governance, and KPI frameworks.
+- Added the v1.4 PDF to the repository and aligned the RSF website release information.
+
 ## 2026-09-04 - White Paper v1.3 and Chapters 5-6 Release
 
 - Published the metadata-enriched English PDF for RSF White Paper v1.3.

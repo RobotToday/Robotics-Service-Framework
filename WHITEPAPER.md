@@ -1,8 +1,8 @@
-# RSF White Paper v1.3
+# RSF White Paper v1.4
 
-The RSF White Paper v1.3 introduces the Robotics Service Framework as a capability framework and certification system for industrial robot service professionals.
+The RSF White Paper v1.4 introduces the Robotics Service Framework as a capability framework and certification system for industrial robot service professionals.
 
-The current public web release covers **Part I: Chapter 1 + Chapter 2 + Chapter 3 + Chapter 4 + Chapter 5 + Chapter 6 + Appendices A-D**. Later chapters will be released progressively through the public roadmap and future RFC process.
+The current public web release covers **Part I: Chapter 1 + Chapter 2 + Chapter 3 + Chapter 4 + Chapter 5 + Chapter 6 + Chapter 7 + Chapter 8 + Appendices A-D**. Chapter 9 and later certification materials will be released progressively through the public roadmap and future RFC process.
 
 ## Purpose
 
@@ -28,8 +28,8 @@ The white paper defines the service-capability layer that sits above formal comp
 | Released | Chapter 4 · Domain 2 · Fault Diagnosis & Technical Support | Introduces the four-layer stratified diagnostic framework, seven diagnostic-tool capabilities, intermittent-fault methods, fault-response and root-cause closure, escalation, knowledge capture, and Domain 2 KPIs. |
 | Released | Chapter 5 · Domain 3 · Remote Service & Digital Operations | Introduces remote-service capability, secure remote access, robot digital twins, operations data infrastructure, predictive and prescriptive maintenance, OTA management, edge-cloud collaboration, and Domain 3 KPIs. |
 | Released | Chapter 6 · Domain 4 · SLA Design & Service Commitment | Introduces robot SLA metrics with OEE as the core indicator, four-tier SLA products, new-entrant assurance strategies, performance tracking, compensation, RaaS restructuring, joint review, and Domain 4 KPIs. |
-| Upcoming | Chapter 7 · Domain 5 · Cross-Platform Service Procedures | Will cover unified service procedures across industrial arms, cobots, AMRs, humanoid robots, and mixed fleets. |
-| Upcoming | Chapter 8 · Domain 6 · AI/ML System Service Methods | Will cover AI-layer service methods, model performance, update and rollback workflows, and AI service governance. |
+| Released | Chapter 7 · Domain 5 · Cross-Platform Service Procedures | Introduces four-platform service classification, systemic cross-platform challenges, the Unified Cross-Platform Service Procedures framework, platform-specific procedures, engineer capability, heterogeneous-fleet management, standardisation evolution, and Domain 5 KPIs. |
+| Released | Chapter 8 · Domain 6 · AI/ML System Service Methods | Introduces AI's dual role in service, AI/ML component and fault classification, model-performance evaluation, full-lifecycle MLOps, AI-enabled service delivery, data governance and compliance, and Domain 6 KPIs. |
 | Upcoming | Chapter 9 · RSF Certification System | Will cover certification principles, four-tier framework, validity, CPD, governance, and market development path. |
 
 ## Chapter 4 Summary
@@ -42,14 +42,20 @@ Chapter 5, **Domain 3 · Remote Service & Digital Operations**, defines the digi
 
 Chapter 6, **Domain 4 · SLA Design & Service Commitment**, turns service promises into measurable and reviewable commitments. It introduces an OEE-centered robot SLA metrics framework, a four-tier SLA product system, assurance strategies for new entrant robot companies, performance tracking and compensation, the RaaS model, joint review, continuous improvement, and Domain 4 KPIs.
 
+## Chapters 7 and 8 Summary
+
+Chapter 7, **Domain 5 · Cross-Platform Service Procedures**, defines how service organisations can find common procedures while respecting platform-specific differences across industrial arms, collaborative robots, AMRs, and humanoid robots. It introduces the Unified Cross-Platform Service Procedures (UCSP) framework, dedicated platform procedures, engineer capability requirements, heterogeneous-fleet service management, a standardisation evolution roadmap, and Domain 5 KPIs.
+
+Chapter 8, **Domain 6 · AI/ML System Service Methods**, addresses AI both as an object of service and as a tool for service delivery. It covers AI/ML component and fault classification, model-performance evaluation, full-lifecycle MLOps, AI-assisted service requests and diagnosis, AI data governance and compliance, and Domain 6 KPIs.
+
 ## Downloads
 
-- [English PDF](assets/pdf/RSF_Whitepaper_v1_3_EN.pdf)
+- [English PDF](assets/pdf/RSF_Whitepaper_v1_4_EN.pdf)
 - Latest web release and downloads: `https://rsf.robottoday.com/white-paper.html`
 
 ## Citation
 
-`RSF Robotics Service Framework v1.3, RobotToday.com`
+`RSF Robotics Service Framework v1.4, RobotToday.com`
 
 ## Boundary
 

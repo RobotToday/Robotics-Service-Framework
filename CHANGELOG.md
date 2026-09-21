@@ -2,6 +2,14 @@
 
 All notable public changes to the Robotics Service Framework repository should be recorded here.
 
+## 2026-09-21 - White Paper v1.5 and Chapter 9 Release
+
+- Published the metadata-enriched English PDF for RSF White Paper v1.5.
+- Updated the public release scope to Part I: Chapters 1-9 + Appendices A-D.
+- Marked Chapter 9 · RSF Certification System as released, covering certification principles, the four-tier progression, assessment architecture, the ATC model, validity and CPD concepts, governance, and market-development pathways.
+- Clarified that RSF certification defines an assessed competency scope and does not itself grant statutory, employer, manufacturer, customer, or site-level authorization.
+- Aligned repository and website release information while retaining separately governed operational parameters and examination specifications as future publications.
+
 ## 2026-09-14 - White Paper v1.4 and Chapters 7-8 Release
 
 - Published the metadata-enriched English PDF for RSF White Paper v1.4.

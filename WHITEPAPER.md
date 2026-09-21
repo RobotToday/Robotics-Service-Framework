@@ -1,8 +1,8 @@
-# RSF White Paper v1.4
+# RSF White Paper v1.5
 
-The RSF White Paper v1.4 introduces the Robotics Service Framework as a capability framework and certification system for industrial robot service professionals.
+The RSF White Paper v1.5 introduces the Robotics Service Framework as a capability framework and certification system for industrial robot service professionals.
 
-The current public web release covers **Part I: Chapter 1 + Chapter 2 + Chapter 3 + Chapter 4 + Chapter 5 + Chapter 6 + Chapter 7 + Chapter 8 + Appendices A-D**. Chapter 9 and later certification materials will be released progressively through the public roadmap and future RFC process.
+The current public web release covers **Part I: Chapter 1 + Chapter 2 + Chapter 3 + Chapter 4 + Chapter 5 + Chapter 6 + Chapter 7 + Chapter 8 + Chapter 9 + Appendices A-D**. Chapter 9 publishes the certification-system architecture; operational parameters take effect only through separately approved and published RSF governance documents.
 
 ## Purpose
 
@@ -30,7 +30,7 @@ The white paper defines the service-capability layer that sits above formal comp
 | Released | Chapter 6 · Domain 4 · SLA Design & Service Commitment | Introduces robot SLA metrics with OEE as the core indicator, four-tier SLA products, new-entrant assurance strategies, performance tracking, compensation, RaaS restructuring, joint review, and Domain 4 KPIs. |
 | Released | Chapter 7 · Domain 5 · Cross-Platform Service Procedures | Introduces four-platform service classification, systemic cross-platform challenges, the Unified Cross-Platform Service Procedures framework, platform-specific procedures, engineer capability, heterogeneous-fleet management, standardisation evolution, and Domain 5 KPIs. |
 | Released | Chapter 8 · Domain 6 · AI/ML System Service Methods | Introduces AI's dual role in service, AI/ML component and fault classification, model-performance evaluation, full-lifecycle MLOps, AI-enabled service delivery, data governance and compliance, and Domain 6 KPIs. |
-| Upcoming | Chapter 9 · RSF Certification System | Will cover certification principles, four-tier framework, validity, CPD, governance, and market development path. |
+| Released | Chapter 9 · RSF Certification System | Publishes the certification principles, Professional–Specialist–Expert–Master progression, assessment architecture, ATC model, validity and CPD concepts, governance, and market-development pathways. |
 
 ## Chapter 4 Summary
 
@@ -48,14 +48,18 @@ Chapter 7, **Domain 5 · Cross-Platform Service Procedures**, defines how servic
 
 Chapter 8, **Domain 6 · AI/ML System Service Methods**, addresses AI both as an object of service and as a tool for service delivery. It covers AI/ML component and fault classification, model-performance evaluation, full-lifecycle MLOps, AI-assisted service requests and diagnosis, AI data governance and compliance, and Domain 6 KPIs.
 
+## Chapter 9 Summary
+
+Chapter 9, **RSF Certification System**, publishes the certification principles, the Professional–Specialist–Expert–Master progression, assessment architecture, Authorized Training Center model, validity and Continuing Professional Development concepts, governance, and market-development pathways. RSF certification defines an assessed competency scope; it does not itself grant statutory, employer, manufacturer, customer, or site-level authorization. Operational parameters, examination specifications, fees, validity periods, CPD requirements, and authorization procedures take effect only when separately approved and published through official RSF governance documents.
+
 ## Downloads
 
-- [English PDF](assets/pdf/RSF_Whitepaper_v1_4_EN.pdf)
+- [English PDF](assets/pdf/RSF_Whitepaper_v1_5_EN.pdf)
 - Latest web release and downloads: `https://rsf.robottoday.com/white-paper.html`
 
 ## Citation
 
-`RSF Robotics Service Framework v1.4, RobotToday.com`
+`RSF Robotics Service Framework v1.5, RobotToday.com`
 
 ## Boundary
 

@@ -4,7 +4,7 @@ The Robotics Service Framework (RSF) is a framework initiative for defining robo
 
 RSF focuses on the service questions that determine whether robot products can be deployed, maintained, repaired, remotely supported, and trusted by customers after purchase.
 
-The current public web release covers Chapter 1, Chapter 2, Chapter 3, Chapter 4, Chapter 5, Chapter 6, Chapter 7, Chapter 8, and Appendices A-D of the RSF White Paper v1.4.
+The current public web release covers Chapter 1, Chapter 2, Chapter 3, Chapter 4, Chapter 5, Chapter 6, Chapter 7, Chapter 8, Chapter 9, and Appendices A-D of the RSF White Paper v1.5.
 
 ## Core Positioning
 
@@ -28,12 +28,13 @@ RSF is not a replacement for existing safety or compliance standards. It is a se
 - Chapter 6 · Domain 4 · SLA Design & Service Commitment: OEE-centered SLA metrics, four-tier SLA products, assurance strategies, performance tracking, compensation, RaaS, joint review, and Domain 4 KPI framework.
 - Chapter 7 · Domain 5 · Cross-Platform Service Procedures: platform classification, systemic cross-platform challenges, the Unified Cross-Platform Service Procedures framework, platform-specific procedures, engineer capability, heterogeneous-fleet management, standardisation roadmap, and Domain 5 KPIs.
 - Chapter 8 · Domain 6 · AI/ML System Service Methods: AI dual-role framework, AI/ML component and fault classification, model-performance evaluation, full-lifecycle MLOps, AI-enabled service delivery, data governance, compliance, and Domain 6 KPIs.
+- Chapter 9 · RSF Certification System: certification principles, four-tier progression, assessment architecture, ATC model, validity and CPD concepts, governance, and market-development pathways.
 - Appendix A · Standards-to-Six Capability Domains Mapping Matrix
 - Appendix B · Automotive 4S System — Adoption Logic and Transformation Boundaries
 - Appendix C · RSF Innovation Contribution and Competitive Positioning
 - Appendix D · Glossary of Terms
 
-Certification/ATC details, service templates, and RFCs will be released progressively through the public roadmap.
+Chapter 9 publishes the certification and ATC architecture. Operational parameters, examination specifications, fees, validity periods, CPD requirements, authorization procedures, service templates, and RFCs require separate approval and publication through the RSF governance process.
 
 ## Primary Audiences
 

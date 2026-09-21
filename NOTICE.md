@@ -39,4 +39,4 @@ Complete RSF White Paper files, full-document reproduction, translation, commerc
 
 Required citation format:
 
-RSF Robotics Service Framework v1.4, RobotToday.com
+RSF Robotics Service Framework v1.5, RobotToday.com

@@ -4,7 +4,7 @@ RSF, Robotics Service Framework, and RobotToday are names associated with the RS
 
 ## Standards References
 
-This repository may reference ISO, IEC, ANSI/RIA, and other standards or frameworks for descriptive and comparative purposes only.
+This repository may reference ISO, IEC, ANSI/A3, and other standards or frameworks for descriptive and comparative purposes only.
 
 This repository does not reproduce official standards text. The official texts issued by the relevant standards bodies remain authoritative for technical requirements, limits, procedures, and compliance obligations.
 
@@ -35,8 +35,8 @@ Organizations applying RSF concepts remain responsible for compliance, safety, s
 
 Short public summaries, contribution materials, issue templates, RFC drafts, and repository documentation may be licensed under CC BY-NC 4.0 where indicated.
 
-Complete RSF White Paper files, full-document reproduction, translation, commercial use, paid training use, certification use, and service-provider authorization require separate written permission.
+The complete v1.6 white paper is licensed under **CC BY-NC-ND 4.0**. With attribution, readers may copy and redistribute it in full and unmodified for noncommercial purposes. Translations, adaptations, and commercial use (including paid training and certification) require prior written authorization. Earlier editions retain their existing terms. See [LICENSE](LICENSE.md).
 
 Required citation format:
 
-RSF Robotics Service Framework v1.5, RobotToday.com
+RSF Robotics Service Framework Whitepaper, RobotToday.com

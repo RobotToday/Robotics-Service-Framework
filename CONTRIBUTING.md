@@ -2,7 +2,7 @@
 
 Thank you for your interest in the Robotics Service Framework (RSF).
 
-This repository is intended for structured feedback on RSF concepts, terminology, public documentation, and future RFC topics. The current public web release covers Chapter 1, Chapter 2, Chapter 3, Chapter 4, Chapter 5, Chapter 6, Chapter 7, Chapter 8, Chapter 9, and Appendices A-D of the RSF White Paper v1.5.
+This repository is intended for structured feedback on RSF concepts, terminology, public documentation, and future RFC topics. The current public web release covers Chapter 1, Chapter 2, Chapter 3, Chapter 4, Chapter 5, Chapter 6, Chapter 7, Chapter 8, Chapter 9, and Appendices A-E of the RSF White Paper v1.6.
 
 ## Good Contributions
 
@@ -15,7 +15,7 @@ This repository is intended for structured feedback on RSF concepts, terminology
 
 ## Out of Scope
 
-- Submitting official standards text copied from ISO, IEC, ANSI/RIA, or other standards bodies.
+- Submitting official standards text copied from ISO, IEC, ANSI/A3, or other standards bodies.
 - Claiming RSF certification authority.
 - Publishing confidential product, customer, failure, or service data.
 - Using this repository to market unrelated products or services.

@@ -2,11 +2,11 @@
 
 Unless otherwise noted, short public summaries, contribution materials, issue templates, RFC drafts, and repository documentation are licensed under the **Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)**.
 
-The complete RSF White Paper PDF/DOCX and any marked full-version documents are not automatically licensed for full reproduction. Copyright belongs to the RSF Initiative. Full copying, republication, translation, commercial use, training use, or redistribution of complete documents requires prior written authorization.
+The RSF Initiative holds copyright in the white paper. See **White Paper v1.6** below for its separate license. Earlier editions retain their existing terms.
 
 Required citation format:
 
-**RSF Robotics Service Framework v1.5, RobotToday.com**
+**RSF Robotics Service Framework Whitepaper, RobotToday.com**
 
 You may:
 
@@ -23,9 +23,13 @@ Full license text:
 
 https://creativecommons.org/licenses/by-nc/4.0/
 
-## Full White Paper and Commercial Use
+## White Paper v1.6
 
-For full-document reproduction, translation, commercial use, paid training, certification, service-provider authorization, or partnership use, contact:
+The complete v1.6 white paper is licensed under **CC BY-NC-ND 4.0**. With attribution, readers may copy and redistribute it in full and unmodified for noncommercial purposes. Translations, adaptations, and commercial use (including paid training and certification) require prior written authorization. See the [full CC BY-NC-ND 4.0 license](https://creativecommons.org/licenses/by-nc-nd/4.0/).
+
+## Permissions and Official Use
+
+For permission beyond the applicable license, or for certification, service-provider authorization, or partnership use, contact:
 
 rsf@robottoday.com
 

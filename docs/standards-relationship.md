@@ -12,6 +12,6 @@ RSF is designed to complement, not replace, existing standards and compliance re
 
 ## Reference Boundary
 
-References to ISO, IEC, ANSI/RIA, and other standards are descriptive only. Official standards texts remain authoritative.
+References to ISO, IEC, ANSI/A3, and other standards are descriptive only. Official standards texts remain authoritative.
 
 Do not copy official standards text into this repository.

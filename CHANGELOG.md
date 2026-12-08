@@ -2,6 +2,13 @@
 
 All notable public changes to the Robotics Service Framework repository should be recorded here.
 
+## 2026-12-08 - White Paper v1.6 Repository Update
+
+- Added the complete English [v1.6 PDF](assets/pdf/RSF_Whitepaper_v1_6_EN.pdf), covering Chapters 1–9 and Appendices A–E, with American English and updated publication metadata.
+- Added Appendix E coverage for cited standards, regulations, research, and industry sources.
+- Synchronized the repository documentation with the revised terminology, citation format, and certification boundaries.
+- Documented the v1.6 white paper's CC BY-NC-ND 4.0 license separately from the repository documentation license.
+
 ## 2026-09-21 - White Paper v1.5 and Chapter 9 Release
 
 - Published the metadata-enriched English PDF for RSF White Paper v1.5.

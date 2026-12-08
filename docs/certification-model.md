@@ -1,6 +1,6 @@
 # Certification Model
 
-The RSF White Paper v1.5 publishes the architecture of the RSF Certification System for assessed robot-service competency.
+The RSF White Paper v1.6 publishes the architecture of the RSF Certification System for assessed robot-service competency.
 
 ## Four Tiers
 
